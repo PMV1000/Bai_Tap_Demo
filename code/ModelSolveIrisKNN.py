@@ -12,7 +12,7 @@ X,y=df.iloc[:,:4],df["nhan"]
 X_tr, X_te, y_tr, y_te = train_test_split(
     X,
     y,
-    test_size=0.3,
+    test_size=0.25,
     random_state=42,
     stratify=y
 )
